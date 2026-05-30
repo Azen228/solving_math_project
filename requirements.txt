@@ -1,0 +1,19 @@
+# ── Core ML ───────────────────────────────────────────────────────────────────
+torch>=2.1.0
+transformers>=4.40.0
+accelerate>=0.27.0
+bitsandbytes>=0.43.0     # 8-bit quantisation for DeepSeek decoder
+
+# ── Retrieval ─────────────────────────────────────────────────────────────────
+faiss-cpu>=1.7.4          # vector index (use faiss-gpu if a GPU build is available)
+numpy>=1.24.0
+
+# ── Computation ───────────────────────────────────────────────────────────────
+sympy>=1.12               # symbolic math for the CALC block
+
+# ── UI ────────────────────────────────────────────────────────────────────────
+gradio>=4.20.0
+
+# ── HuggingFace utilities ─────────────────────────────────────────────────────
+huggingface-hub>=0.21.0
+safetensors>=0.4.0
